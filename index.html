@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trendify — Teen Fashion & Accessories</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #f5f7fa;
+    }
+    .navbar {
+      background: linear-gradient(90deg, #ff66b2, #ff9e2c);
+    }
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #fff !important;
+    }
+    .sidebar {
+      background: #fff;
+      border-right: 1px solid #ddd;
+      padding: 1.5rem;
+      height: 100%;
+      border-radius: 10px;
+    }
+    .product-card img {
+      height: 230px;
+      object-fit: cover;
+      border-radius: 10px 10px 0 0;
+    }
+    .product-card {
+      border-radius: 10px;
+      transition: all 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #222;
+      color: #ccc;
+      padding: 3rem 0;
+    }
+    footer a {
+      color: #ff66b2;
+      text-decoration: none;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+    .category-title {
+      font-weight: bold;
+      color: #ff66b2;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Trendify</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">New Arrivals</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        </ul>
+        <form class="d-flex me-3" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search trends...">
+          <button class="btn btn-light" type="submit">Search</button>
+        </form>
+        <button class="btn btn-outline-light me-2" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
+        <button class="btn btn-dark">Sign Up</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <div class="container-fluid mt-4">
+    <div class="row">
+      <!-- SIDEBAR -->
+      <aside class="col-md-3 mb-4">
+        <div class="sidebar shadow-sm">
+          <h5 class="category-title mb-3">Categories</h5>
+          <ul class="list-group">
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark">Clothing</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark">Sneakers</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark">Accessories</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark">Gadgets</a></li>
+            <li class="list-group-item"><a href="#" class="text-decoration-none text-dark">School & Stationery</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- PRODUCT GRID -->
+      <main class="col-md-9">
+        <h3 class="fw-bold mb-4 text-gradient">🔥 Popular Items This Week</h3>
+        <div class="row g-4">
+
+          <!-- Product Cards -->
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card">
+              <img src="https://fearofgod.com/cdn/shop/files/785SP252040K_KIDS_FLEECE_HOODIE-JET_BLACK_1-copy_1920x.jpg?v=1755626185" alt="Hoodie">
+              <div class="card-body">
+                <h6 class="card-title">Oversized Hoodie</h6>
+                <p class="text-muted">Unisex — Soft Cotton</p>
+                <p class="fw-bold">$39.99</p>
+                <button class="btn btn-outline-dark w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card">
+              <img src="https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto/fliho8ygw5nogbmtcbft/AIR+VAPORMAX+PLUS.png" alt="Sneakers">
+              <div class="card-body">
+                <h6 class="card-title">Chunky Sneakers</h6>
+                <p class="text-muted">Trendy streetwear</p>
+                <p class="fw-bold">$69.99</p>
+                <button class="btn btn-outline-dark w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card">
+              <img src="https://scene7.zumiez.com/is/image/zumiez/product_main_medium_2x/Sprayground-Spray-Poetry-Backpack-_384886-front-US.jpg" alt="Backpack">
+              <div class="card-body">
+                <h6 class="card-title">Mini Backpack</h6>
+                <p class="text-muted">Pastel color, waterproof</p>
+                <p class="fw-bold">$29.99</p>
+                <button class="btn btn-outline-dark w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card">
+              <img src="https://helios-i.mashable.com/imagery/articles/06n6X21bk3OIeDqoTNQwp4A/hero-image.fill.size_1248x702.v1725904073.png" alt="Earbuds">
+              <div class="card-body">
+                <h6 class="card-title">Wireless Earbuds</h6>
+                <p class="text-muted">Bluetooth 5.3, pink</p>
+                <p class="fw-bold">$49.99</p>
+                <button class="btn btn-outline-dark w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card">
+              <img src="https://www.tennisplaza.com/prodimages/38543-DEFAULT-l.jpg" alt="Cap">
+              <div class="card-body">
+                <h6 class="card-title">Denim Cap</h6>
+                <p class="text-muted">Adjustable, unisex</p>
+                <p class="fw-bold">$19.99</p>
+                <button class="btn btn-outline-dark w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card">
+              <img src="https://m.media-amazon.com/images/I/81Rhbk24n4L.jpg" alt="Phone Case">
+              <div class="card-body">
+                <h6 class="card-title">Glitter Phone Case</h6>
+                <p class="text-muted">For iPhone & Samsung</p>
+                <p class="fw-bold">$14.99</p>
+                <button class="btn btn-outline-dark w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card">
+              <img src="https://www.hublot.com/sites/default/files/styles/watch_item_desktop_2x/public/2024-07/Spirit-Of-Big-Bang-Sang-Bleu-King-Gold-Blue-soldier-shot-corrected.png?itok=UEfibErH" alt="Watch">
+              <div class="card-body">
+                <h6 class="card-title">Smartwatch Lite</h6>
+                <p class="text-muted">Fitness + Notifications</p>
+                <p class="fw-bold">$59.99</p>
+                <button class="btn btn-outline-dark w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-md-4 col-lg-3">
+            <div class="card product-card">
+              <img src="https://coach.scene7.com/is/image/Coach/cx686_gld_a0?$desktopProductZoom$" alt="Bracelet">
+              <div class="card-body">
+                <h6 class="card-title">Beaded Bracelet</h6>
+                <p class="text-muted">Handmade with love</p>
+                <p class="fw-bold">$9.99</p>
+                <button class="btn btn-outline-dark w-100">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- LOGIN MODAL -->
+  <div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Login to Trendify</h5>
+          <button class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+              <input type="password" class="form-control" placeholder="Enter password">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="mt-5">
+    <div class="container text-center">
+      <h5 class="fw-bold mb-3">Trendify</h5>
+      <p>© 2025 Trendify | All rights reserved.</p>
+      <div class="d-flex justify-content-center gap-3 mt-2">
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Support</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
